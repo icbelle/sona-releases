@@ -1,0 +1,1 @@
+Sona Windows kurulum dosyaları
